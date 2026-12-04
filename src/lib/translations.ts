@@ -4,7 +4,7 @@ export type Translations = typeof translations.fr;
 export const translations = {
     fr: {
         nav: {
-            tours: 'Nos Tours',
+            tours: 'Nos Tours Privés',
             about: 'À Propos',
             guide: 'Votre Guide',
             avis: 'Avis',
@@ -52,12 +52,12 @@ export const translations = {
             title: 'Tours privés et Expériences Uniques à Barcelone et en Catalogne',
             subtitle: 'Petits groupes, guide local passionné',
             description: 'Des excursions personnalisées pour découvrir les secrets de la Catalogne, loin des foules touristiques — culture, nature et aventure',
-            cta_discover: 'Voir Tous les Tours',
+            cta_discover: 'Voir Tous les Tours Privés',
             cta_contact: 'Contactez-moi'
         },
         seo: {
-            title: 'Tours & Detours - Tours et Expériences Uniques à Barcelone',
-            description: 'Excursions personnalisées et tours guidés en Catalogne. Découvrez Girona, Costa Brava, Montserrat et plus encore avec un expert local.'
+            title: 'Tours & Detours - Tours Privés et Expériences Uniques à Barcelone',
+            description: 'Excursions personnalisées et tours privés guidés en Catalogne. Découvrez Girona, Costa Brava, Montserrat et plus encore avec un expert local.'
         },
         stats: {
             exp: "ans d'expérience",
@@ -73,7 +73,7 @@ export const translations = {
             section_title: 'Excursions Guidées en Catalogne',
             category_title: 'Trouvez votre prochaine aventure',
             selection_tag: 'Sélection du tour',
-            top_tours_title: 'Nos tours incontournables',
+            top_tours_title: 'Nos tours privés incontournables',
             top_tours_desc: 'Excursions privées en petit groupe à Barcelone et en Catalogne. Chaque excursion est soigneusement conçue pour vous offrir une expérience authentique, loin des sentiers battus et s’adaptant à vos intérêts.',
             section_desc: 'Chaque excursion est soigneusement conçue pour vous offrir une expérience authentique, loin des sentiers battus.',
             learn_more: 'Plus d\'Informations',
@@ -105,7 +105,7 @@ export const translations = {
                 bcn: 'Barcelona city',
                 outside: 'Outside of Barcelona'
             },
-            no_tours_found: 'Aucun tour trouvé dans cette catégorie.'
+            no_tours_found: 'Aucun tour privé trouvé dans cette catégorie.'
         },
         quick_question: {
             title: 'Encore un doute ?',
@@ -138,7 +138,7 @@ export const translations = {
             title: "Ce que j'apporte à chaque excursion",
             items: [
                 { title: 'Expertise Locale', desc: 'Connaissance approfondie de la culture, la nature et la logistique.' },
-                { title: 'Activités Riches', desc: 'Des tours qui connectent avec les histoires et les communautés locales.' },
+                { title: 'Activités Riches', desc: 'Des tours privés qui connectent avec les histoires et les communautés locales.' },
                 { title: 'Sécurité', desc: 'Formé à la gestion de groupe et au leadership outdoor.' },
                 { title: 'Responsable', desc: 'Privilégie la durabilité et les routes à faible impact.' }
             ]
@@ -155,11 +155,11 @@ export const translations = {
             form_title: 'Envoyez un message',
             name: 'Nom',
             email: 'Email',
-            tour: 'Tour souhaité',
+            tour: 'Tour privé souhaité',
             date: 'Date préférée',
             message: 'Message',
             cta: 'Envoyer ma demande',
-            select_tour: 'Sélectionnez un tour',
+            select_tour: 'Sélectionnez un tour privé',
             success_toast: 'Message envoyé ! Nous vous répondrons rapidement.',
             error_toast: "Impossible d'envoyer le message. Réessayez ou contactez-nous par WhatsApp.",
             name_placeholder: 'Votre nom',
@@ -256,12 +256,12 @@ export const translations = {
             items: [
                 { q: 'Combien de temps dure le tour ?', a: 'La durée est indiquée sur chaque fiche tour. Les journées complètes durent généralement 8 à 10 heures, les demi-journées 4 à 5 heures.' },
                 { q: "Qu'est-ce qui est inclus dans le prix ?", a: 'Le transport privé aller-retour depuis Barcelone, le guide expert, et les éléments listés dans la section "Inclus". Les repas ne sont généralement pas inclus sauf mention contraire.' },
-                { q: 'Le tour est-il adapté aux enfants ?', a: 'Oui, la plupart de nos tours sont adaptés aux familles. Contactez-nous pour des recommandations personnalisées selon l\'âge de vos enfants.' },
+                { q: 'Le tour est-il adapté aux enfants ?', a: 'Oui, la plupart de nos tours privés sont adaptés aux familles. Contactez-nous pour des recommandations personnalisées selon l\'âge de vos enfants.' },
                 { q: "D'où part le tour ?", a: 'Nous venons vous chercher directement à votre hébergement à Barcelone (hôtel, appartement, etc.).' },
                 { q: "Puis-je personnaliser l'itinéraire ?", a: 'Absolument ! Tous nos tours sont privés et personnalisables. Contactez-nous avec vos envies et nous adapterons le programme.' },
                 { q: "Que se passe-t-il s'il pleut ?", a: 'En cas de conditions météo défavorables, nous proposons un report gratuit ou une alternative adaptée. Annulation flexible 24h avant.' },
                 { q: 'Comment réserver ?', a: 'Réservez directement sur notre site avec paiement sécurisé par Stripe. Vous recevrez une confirmation par email immédiatement.' },
-                { q: 'Quelle est la taille du groupe ?', a: 'Tous nos tours sont en petit groupe (1 à 8 personnes maximum) pour une expérience authentique et personnalisée.' },
+                { q: 'Quelle est la taille du groupe ?', a: 'Tous nos tours privés sont en petit groupe (1 à 8 personnes maximum) pour une expérience authentique et personnalisée.' },
             ]
         },
         footer: {
@@ -277,7 +277,7 @@ export const translations = {
         },
         whatsapp: {
             floating_text: 'Une question ? Discutez avec moi !',
-            message_prefix: 'Bonjour Antoine ! Je suis intéressé par vos tours...'
+            message_prefix: 'Bonjour Antoine ! Je suis intéressé par vos tours privés...'
         },
         cookies: {
             title: 'Respect de votre vie privée',
@@ -458,7 +458,7 @@ export const translations = {
     },
     en: {
         nav: {
-            tours: 'Our Tours',
+            tours: 'Our Private Tours',
             about: 'About',
             guide: 'Your Guide',
             avis: 'Reviews',
@@ -506,12 +506,12 @@ export const translations = {
             title: 'Unique private Tours and Experiences in Barcelona and Catalonia',
             subtitle: 'Small groups, passionate local guide',
             description: 'Personalized excursions to discover the secrets of Catalonia, away from the tourist crowds — culture, nature, and adventure',
-            cta_discover: 'See All Tours',
+            cta_discover: 'See All Private Tours',
             cta_contact: 'Contact Me'
         },
         seo: {
             title: 'Tours & Detours - Unique Private Tours and Experiences in Barcelona and Catalonia',
-            description: 'Personalized excursions and guided tours in Catalonia. Discover Girona, Costa Brava, Montserrat and more with a local expert.'
+            description: 'Personalized excursions and private guided tours in Catalonia. Discover Girona, Costa Brava, Montserrat and more with a local expert.'
         },
         stats: {
             exp: 'years experience',
@@ -527,7 +527,7 @@ export const translations = {
             section_title: 'Guided Excursions in Catalonia',
             category_title: 'Find your next adventure',
             selection_tag: 'Tour Selection',
-            top_tours_title: 'Our Must-See Tours',
+            top_tours_title: 'Our Must-See Private Tours',
             top_tours_desc: 'Private excursions in small groups in Barcelona and Catalonia. Each excursion is carefully designed to offer you an authentic experience, off the beaten path and tailored to your interests.',
             section_desc: 'Each excursion is carefully designed to offer you an authentic experience, off the beaten path.',
             learn_more: 'More Information',
@@ -559,7 +559,7 @@ export const translations = {
                 bcn: 'Barcelona City',
                 outside: 'Outside of Barcelona'
             },
-            no_tours_found: 'No tours found in this category.'
+            no_tours_found: 'No private tours found in this category.'
         },
         quick_question: {
             title: 'Still have questions?',
@@ -592,7 +592,7 @@ export const translations = {
             title: "What I bring to every excursion",
             items: [
                 { title: 'Local Expertise', desc: 'In-depth knowledge of culture, nature, and on-the-ground logistics.' },
-                { title: 'Rich Activities', desc: 'Tours that connect travelers with local stories and communities.' },
+                { title: 'Rich Activities', desc: 'Private tours that connect travelers with local stories and communities.' },
                 { title: 'Safety', desc: 'Trained in group management and outdoor activity leadership.' },
                 { title: 'Responsible', desc: 'Prioritizing sustainability and low-impact routes.' }
             ]
@@ -609,11 +609,11 @@ export const translations = {
             form_title: 'Send a message',
             name: 'Name',
             email: 'Email',
-            tour: 'Desired Tour',
+            tour: 'Desired Private Tour',
             date: 'Preferred Date',
             message: 'Message',
             cta: 'Send My Request',
-            select_tour: 'Select a tour',
+            select_tour: 'Select a private tour',
             success_toast: 'Message sent! We will reply shortly.',
             error_toast: "Could not send the message. Please retry or contact us on WhatsApp.",
             name_placeholder: 'Your name',
@@ -710,12 +710,12 @@ export const translations = {
             items: [
                 { q: 'How long is the tour?', a: 'Duration is indicated on each tour page. Full days typically last 8–10 hours, half days 4–5 hours.' },
                 { q: "What's included in the price?", a: 'Round-trip private transport from Barcelona, expert guide, and all items listed in the "Included" section. Meals are not included unless stated otherwise.' },
-                { q: 'Is the tour suitable for children?', a: "Yes, most of our tours are family-friendly. Contact us for personalized recommendations based on your children's ages." },
+                { q: 'Is the tour suitable for children?', a: "Yes, most of our private tours are family-friendly. Contact us for personalized recommendations based on your children's ages." },
                 { q: 'Where does the tour depart from?', a: 'We pick you up directly from your accommodation in Barcelona (hotel, apartment, etc.).' },
                 { q: 'Can I customize the itinerary?', a: 'Absolutely! All our tours are private and fully customizable. Contact us with your preferences and we\'ll tailor the program.' },
                 { q: 'What happens if it rains?', a: 'In case of unfavorable weather, we offer a free reschedule or an adapted alternative. Flexible cancellation up to 24h before.' },
                 { q: 'How do I book?', a: 'Book directly on our website with secure Stripe payment. You\'ll receive an instant confirmation email.' },
-                { q: 'What is the group size?', a: 'All our tours are small group (1 to 8 people max) for an authentic and personalized experience.' },
+                { q: 'What is the group size?', a: 'All our private tours are small group (1 to 8 people max) for an authentic and personalized experience.' },
             ]
         },
         footer: {
@@ -731,7 +731,7 @@ export const translations = {
         },
         whatsapp: {
             floating_text: 'Any questions? Chat with me!',
-            message_prefix: 'Hello Antoine! I am interested in your tours...'
+            message_prefix: 'Hello Antoine! I am interested in your private tours...'
         },
         cookies: {
             title: 'Respecting your privacy',
@@ -912,7 +912,7 @@ export const translations = {
     },
     es: {
         nav: {
-            tours: 'Nuestros Tours',
+            tours: 'Nuestros Tours Privados',
             about: 'Sobre mí',
             guide: 'Tu Guía',
             avis: 'Opiniones',
@@ -960,12 +960,12 @@ export const translations = {
             title: 'Tours privados y Experiencias Únicas en Barcelona y Cataluña',
             subtitle: 'Grupos pequeños, guía local apasionado',
             description: 'Excursiones personalizadas para descubrir los secretos de Cataluña, lejos de las multitudes — cultura, naturaleza y aventura',
-            cta_discover: 'Ver Todos los Tours',
+            cta_discover: 'Ver Todos los Tours Privados',
             cta_contact: 'Contáctame'
         },
         seo: {
-            title: 'Tours & Detours - Tours y Experiencias Únicas en Barcelona',
-            description: 'Excursiones personalizadas y tours guiados en Cataluña. Descubre Girona, Costa Brava, Montserrat y mucho más con un experto local.'
+            title: 'Tours & Detours - Tours Privados y Experiencias Únicas en Barcelona',
+            description: 'Excursiones personalizadas y tours privados guiados en Cataluña. Descubre Girona, Costa Brava, Montserrat y mucho más con un experto local.'
         },
         stats: {
             exp: 'años de experiencia',
@@ -981,7 +981,7 @@ export const translations = {
             section_title: 'Excursions Guidées en Cataluña',
             category_title: 'Encuentra tu próxima aventura',
             selection_tag: 'Selección del tour',
-            top_tours_title: 'Nuestros tours imprescindibles',
+            top_tours_title: 'Nuestros tours privados imprescindibles',
             top_tours_desc: 'Excursiones privadas en grupos pequeños en Barcelona y Cataluña. Cada excursión está cuidadosamente diseñada para ofrecerle una experiencia auténtica, fuera de las rutas habituales y adaptada a sus intereses.',
             section_desc: 'Cada excursión está cuidadosamente diseñada para ofrecerte una experiencia auténtica, fuera de las rutas comunes.',
             learn_more: 'Más Información',
@@ -1013,7 +1013,7 @@ export const translations = {
                 bcn: 'Barcelona ciudad',
                 outside: 'Fuera de Barcelona'
             },
-            no_tours_found: 'No se han encontrado tours en esta categoría.'
+            no_tours_found: 'No se han encontrado tours privados en esta categoría.'
         },
         quick_question: {
             title: '¿Aún tienes dudas?',
@@ -1046,7 +1046,7 @@ export const translations = {
             title: "Lo que aporto a cada excursión",
             items: [
                 { title: 'Experiencia Local', desc: 'Conocimiento profundo de la cultura, la naturaleza y la logística.' },
-                { title: 'Actividades Ricas', desc: 'Tours que conectan con las historias y las comunidades locales.' },
+                { title: 'Actividades Ricas', desc: 'Tours privados que conectan con las historias y las comunidades locales.' },
                 { title: 'Seguridad', desc: 'Formado en gestión de grupos y liderazgo outdoor.' },
                 { title: 'Responsable', desc: 'Prioriza la sostenibilidad y las rutas de bajo impacto.' }
             ]
@@ -1063,11 +1063,11 @@ export const translations = {
             form_title: 'Enviar un mensaje',
             name: 'Nombre',
             email: 'Email',
-            tour: 'Tour deseado',
+            tour: 'Tour privado deseado',
             date: 'Fecha preferida',
             message: 'Mensaje',
             cta: 'Enviar Solicitud',
-            select_tour: 'Selecciona un tour',
+            select_tour: 'Selecciona un tour privado',
             success_toast: '¡Mensaje enviado! Te responderemos pronto.',
             error_toast: 'No se pudo enviar el mensaje. Inténtalo de nuevo o contáctanos por WhatsApp.',
             name_placeholder: 'Tu nombre',
@@ -1164,12 +1164,12 @@ export const translations = {
             items: [
                 { q: '¿Cuánto dura el tour?', a: 'La duración está indicada en cada ficha del tour. Los días completos suelen durar 8 a 10 horas, las medias jornadas 4 a 5 horas.' },
                 { q: '¿Qué está incluido en el precio?', a: 'Transporte privado ida y vuelta desde Barcelona, guía experto y los elementos listados en la sección "Incluido". Las comidas no están incluidas salvo que se indique lo contrario.' },
-                { q: '¿El tour es apto para niños?', a: 'Sí, la mayoría de nuestros tours son aptos para familias. Contáctenos para recomendaciones personalizadas según la edad de sus hijos.' },
+                { q: '¿El tour es apto para niños?', a: 'Sí, la mayoría de nuestros tours privados son aptos para familias. Contáctenos para recomendaciones personalizadas según la edad de sus hijos.' },
                 { q: '¿Desde dónde sale el tour?', a: 'Te recogemos directamente en tu alojamiento en Barcelona (hotel, apartamento, etc.).' },
                 { q: '¿Puedo personalizar el itinerario?', a: '¡Por supuesto! Todos nuestros tours son privados y personalizables. Contáctenos con sus preferencias y adaptaremos el programa.' },
                 { q: '¿Qué pasa si llueve?', a: 'En caso de condiciones meteorológicas desfavorables, ofrecemos un cambio de fecha gratuito o una alternativa adaptada. Cancelación flexible 24h antes.' },
                 { q: '¿Cómo reservo?', a: 'Reserve directamente en nuestro sitio web con pago seguro por Stripe. Recibirá un email de confirmación de inmediato.' },
-                { q: '¿Cuál es el tamaño del grupo?', a: 'Todos nuestros tours son en grupo pequeño (1 a 8 personas máximo) para una experiencia auténtica y personalizada.' },
+                { q: '¿Cuál es el tamaño del grupo?', a: 'Todos nuestros tours privados son en grupo pequeño (1 a 8 personas máximo) para una experiencia auténtica y personalizada.' },
             ]
         },
         footer: {
@@ -1185,7 +1185,7 @@ export const translations = {
         },
         whatsapp: {
             floating_text: '¿Una pregunta? ¡Chatea conmigo!',
-            message_prefix: '¡Hola Antoine! Estoy interesado en tus tours...'
+            message_prefix: '¡Hola Antoine! Estoy interesado en tus tours privados...'
         },
         cookies: {
             title: 'Respeto a tu privacidad',
