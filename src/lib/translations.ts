@@ -13,7 +13,8 @@ export const translations = {
             live: 'Live Experience',
             no_live: 'Pas de tour en cours',
             enter_code: 'Entrez le code du tour',
-            home: 'Accueil'
+            home: 'Accueil',
+            agencies: 'Agences'
         },
         common: {
             back: 'Retour',
@@ -53,7 +54,11 @@ export const translations = {
             subtitle: 'Petits groupes, guide local passionné',
             description: 'Des excursions personnalisées pour découvrir les secrets de la Catalogne, loin des foules touristiques — culture, nature et aventure',
             cta_discover: 'Voir Tous les Tours',
-            cta_contact: 'Contactez-moi'
+            cta_contact: 'Contactez-moi',
+            cta_agencies: 'Agences : comment nous travaillons ensemble'
+        },
+        agencies: {
+            alt: 'Brochure agences Tours & Detours « How we work together » : nos 5 étapes de travail avec les agences, marque blanche, devis sur mesure et contacts'
         },
         seo: {
             title: 'Tours & Detours - Tours et Expériences Uniques à Barcelone',
@@ -471,7 +476,8 @@ export const translations = {
             live: 'Live Experience',
             no_live: 'No tour in progress',
             enter_code: 'Enter tour code',
-            home: 'Home'
+            home: 'Home',
+            agencies: 'Agencies'
         },
         common: {
             back: 'Back',
@@ -511,7 +517,11 @@ export const translations = {
             subtitle: 'Small groups, passionate local guide',
             description: 'Personalized excursions to discover the secrets of Catalonia, away from the tourist crowds — culture, nature, and adventure',
             cta_discover: 'See All Tours',
-            cta_contact: 'Contact Me'
+            cta_contact: 'Contact Me',
+            cta_agencies: 'Agencies: how we work together'
+        },
+        agencies: {
+            alt: 'Tours & Detours agency brochure “How we work together”: our 5 steps for working with agencies, white-label delivery, tailored quotes and contact details'
         },
         seo: {
             title: 'Tours & Detours - Unique Private Tours and Experiences in Barcelona and Catalonia',
@@ -929,7 +939,8 @@ export const translations = {
             live: 'Experiencia Live',
             no_live: 'No hay tour en curso',
             enter_code: 'Introduce el código del tour',
-            home: 'Inicio'
+            home: 'Inicio',
+            agencies: 'Agencias'
         },
         common: {
             back: 'Volver',
@@ -969,7 +980,11 @@ export const translations = {
             subtitle: 'Grupos pequeños, guía local apasionado',
             description: 'Excursiones personalizadas para descubrir los secretos de Cataluña, lejos de las multitudes — cultura, naturaleza y aventura',
             cta_discover: 'Ver Todos los Tours',
-            cta_contact: 'Contáctame'
+            cta_contact: 'Contáctame',
+            cta_agencies: 'Agencias: cómo trabajamos juntos'
+        },
+        agencies: {
+            alt: 'Folleto para agencias de Tours & Detours «How we work together»: nuestros 5 pasos para trabajar con agencias, marca blanca, presupuestos a medida y contactos'
         },
         seo: {
             title: 'Tours & Detours - Tours y Experiencias Únicas en Barcelona',
