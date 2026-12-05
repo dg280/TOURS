@@ -203,119 +203,19 @@ export const AboutPage = ({
         </div>
       </section>
 
-      {/* SECTION 4: AGENCIES — Antoine's brochure page, reproduced as is */}
+      {/* SECTION 4: AGENCIES — Antoine's brochure page, shown as is */}
       <section id="agencies" className="bg-white pt-12 md:pt-16">
         <div className="container-custom">
-          <p className="text-[#4f7d5c] font-bold uppercase tracking-[0.25em] text-[11px] mb-3">
-            {at.agencies.tag}
-          </p>
-          <h2 className="font-sans tracking-normal text-[2rem] md:text-[2.5rem] font-bold text-[#27313a] leading-tight mb-10">
-            {at.agencies.title}
-          </h2>
-
-          <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
-            {at.agencies.steps.map((step, i: number) => (
-              <li key={i}>
-                <div className="w-12 h-12 rounded-full border border-[#4f7d5c] text-[#4f7d5c] flex items-center justify-center font-semibold mb-5">
-                  {i + 1}
-                </div>
-                <h3 className="font-sans tracking-normal font-bold text-[#27313a] text-lg mb-1">
-                  {step.title}
-                </h3>
-                <p className="text-gray-600 text-[0.95rem] leading-relaxed">
-                  {step.desc}
-                </p>
-              </li>
-            ))}
-          </ol>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-            {at.agencies.boxes.map((box, i: number) => (
-              <div
-                key={i}
-                className={`rounded-xl px-8 py-7 ${i === 0 ? "bg-[#27313a]" : "bg-[#f4efe7]"}`}
-              >
-                <h3
-                  className={`font-sans tracking-normal font-bold text-lg mb-2 ${i === 0 ? "text-[#e08a4f]" : "text-[#4f7d5c]"}`}
-                >
-                  {box.title}
-                </h3>
-                <p
-                  className={`text-[0.95rem] leading-relaxed ${i === 0 ? "text-gray-200" : "text-gray-700"}`}
-                >
-                  {box.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          {/* The four photos are cropped out of the brochure page itself */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
-            {[
-              { left: "-27.068%", alt: "Collioure" },
-              { left: "-136.090%", alt: "Camí de Ronda" },
-              { left: "-245.489%", alt: "Priorat" },
-              { left: "-354.511%", alt: "Girona" },
-            ].map((photo) => (
-              <div
-                key={photo.alt}
-                className="relative overflow-hidden rounded-lg aspect-[266/175]"
-              >
-                <img
-                  data-testid="agencies-photo"
-                  src="/agencies-brochure.jpg"
-                  alt={photo.alt}
-                  loading="lazy"
-                  className="absolute max-w-none"
-                  style={{ width: "481.203%", left: photo.left, top: "-297.143%" }}
-                />
-              </div>
-            ))}
-          </div>
+          <img
+            src="/agencies-brochure.jpg"
+            alt={at.agencies.alt}
+            width={1280}
+            height={904}
+            loading="lazy"
+            className="block w-full h-auto"
+          />
         </div>
 
-        <div className="bg-[#27313a] text-white py-10">
-          <div className="container-custom flex items-center justify-between gap-8">
-            <div>
-              <h2 className="font-sans tracking-normal text-[1.75rem] md:text-[2.25rem] font-bold leading-tight mb-5">
-                {at.agencies.cta}
-              </h2>
-              <p className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-300">
-                <span className="font-bold text-white">
-                  {at.agencies.signature}
-                </span>
-                <a href={`mailto:${at.agencies.email}`} className="hover:text-white">
-                  {at.agencies.email}
-                </a>
-                <span>
-                  <a
-                    href={`https://wa.me/${at.agencies.whatsapp.replace(/\D/g, "")}`}
-                    className="hover:text-white"
-                  >
-                    {at.agencies.whatsapp}
-                  </a>
-                  {" · "}
-                  <a
-                    href={`tel:${at.agencies.phone.replace(/\s/g, "")}`}
-                    className="hover:text-white"
-                  >
-                    {at.agencies.phone}
-                  </a>
-                </span>
-                <a href={`https://${at.agencies.website}`} className="hover:text-white">
-                  {at.agencies.website}
-                </a>
-              </p>
-            </div>
-            <div className="hidden md:flex w-24 h-24 bg-[#4f7d5c] items-center justify-center shrink-0">
-              <img
-                src="/whiteLogo.png"
-                alt="Tours & Detours"
-                className="w-20 h-20 object-contain"
-              />
-            </div>
-          </div>
-        </div>
       </section>
 
       {/* SECTION 5: WHY US */}

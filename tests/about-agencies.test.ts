@@ -2,9 +2,11 @@ import { test, expect } from "@playwright/test";
 
 /**
  * Demande #33 : la planche « How we work together » de la brochure agences
- * d'Antoine doit figurer telle quelle sur la page À propos (/about) :
- * 5 étapes, 3 encadrés, 4 photos et le bandeau de contact.
+ * d'Antoine doit figurer sur la page À propos (/about) telle quelle :
+ * l'image de la brochure, entière et non retouchée, pas une recomposition.
  */
+
+const BROCHURE_SRC = "/agencies-brochure.jpg";
 
 test.describe("About page — How we work together (agencies)", () => {
   test.beforeEach(async ({ page }) => {
@@ -17,47 +19,51 @@ test.describe("About page — How we work together (agencies)", () => {
     });
   });
 
-  test("the brochure section is rendered on /about", async ({ page }) => {
+  test("the brochure page is shown as is, whole and uncropped", async ({
+    page,
+  }) => {
     await page.goto("/about");
 
     const section = page.locator("section#agencies");
-    await expect(section).toBeVisible({ timeout: 20000 });
+    await expect(section).toBeAttached({ timeout: 20000 });
 
-    await expect(section.getByText("How we work together")).toBeVisible();
-    await expect(
-      section.getByRole("heading", {
-        name: "Simple for you, seamless for your clients",
-      }),
-    ).toBeVisible();
+    // Exactly one image in the section: the brochure page itself
+    const imgs = section.locator("img");
+    await expect(imgs).toHaveCount(1);
+    const img = imgs.first();
+    await expect(img).toHaveAttribute("src", BROCHURE_SRC);
+    await expect(img).toHaveAttribute("alt", /How we work together/);
 
-    for (const step of [
-      "Intro call",
-      "Your inquiry",
-      "Tailored proposal",
-      "I coordinate",
-      "On the ground",
-    ]) {
-      await expect(section.getByRole("heading", { name: step })).toBeVisible();
-    }
+    // No HTML re-composition of the brochure around it
+    await expect(section.getByRole("heading")).toHaveCount(0);
 
-    for (const box of [
-      "White-label delivery if needed",
-      "Quotes built on your brief",
-      "Reliable & accountable",
-    ]) {
-      await expect(section.getByRole("heading", { name: box })).toBeVisible();
-    }
+    await img.scrollIntoViewIfNeeded();
+    await expect(img).toBeVisible();
+    await expect
+      .poll(() => img.evaluate((el: HTMLImageElement) => el.naturalWidth))
+      .toBe(1280);
 
-    await expect(section.locator("img[data-testid='agencies-photo']")).toHaveCount(4);
-
-    await expect(
-      section.getByText("Let’s create your clients’ Catalonia together"),
-    ).toBeVisible();
-    await expect(section.getByText("Antoine Pilard · Tours & Detours")).toBeVisible();
-    await expect(
-      section.locator("a[href='mailto:info@toursandetours.com']"),
-    ).toBeVisible();
-    await expect(section.getByText("+34 641 21 80 96")).toBeVisible();
-    await expect(section.getByText("www.toursandetours.eu")).toBeVisible();
+    // Rendered at the brochure's own proportions, nothing cropped or clipped
+    const geom = await img.evaluate((el: HTMLImageElement) => {
+      const r = el.getBoundingClientRect();
+      const parent = el.parentElement!.getBoundingClientRect();
+      return {
+        w: r.width,
+        h: r.height,
+        ratio: el.naturalWidth / el.naturalHeight,
+        fit: getComputedStyle(el).objectFit,
+        insideParent:
+          r.left >= parent.left - 1 &&
+          r.right <= parent.right + 1 &&
+          r.top >= parent.top - 1 &&
+          r.bottom <= parent.bottom + 1,
+        viewport: window.innerWidth,
+      };
+    });
+    expect(geom.fit).not.toBe("cover");
+    expect(Math.abs(geom.w / geom.h - geom.ratio)).toBeLessThan(0.01);
+    expect(geom.insideParent).toBe(true);
+    expect(geom.w).toBeLessThanOrEqual(geom.viewport);
+    expect(geom.w).toBeGreaterThan(Math.min(600, geom.viewport * 0.8));
   });
 });
