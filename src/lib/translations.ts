@@ -45,6 +45,23 @@ export const translations = {
                     { title: "Flexibilité totale", desc: "On s'adapte à votre rythme et vos envies." }
                 ]
             },
+            agencies: {
+                label: 'Agences', tag: 'Comment nous travaillons ensemble', title: 'Simple pour vous, fluide pour vos clients',
+                steps: [
+                    { title: 'Premier appel', desc: 'Nous faisons connaissance et vérifions que nous partageons les mêmes valeurs et exigences.' },
+                    { title: 'Votre demande', desc: 'Envoyez le brief par email ou WhatsApp : dates, groupe, âges, centres d’intérêt, budget.' },
+                    { title: 'Proposition sur mesure', desc: 'Journées sous 48 heures ; programmes de plusieurs jours sous 3 à 5 jours ouvrés.' },
+                    { title: 'Je coordonne', desc: 'Une fois validé, je réserve et briefe chaque restaurant, domaine viticole et partenaire.' },
+                    { title: 'Sur le terrain', desc: 'Je guide vos clients ou reste joignable sur WhatsApp toute la journée, avec des plans de secours prêts.' }
+                ],
+                boxes: [
+                    { title: 'Prestation en marque blanche si besoin', desc: 'Je représente votre marque sur le terrain. Vos clients restent vos clients : aucune mention Tours & Detours et aucune sollicitation directe.' },
+                    { title: 'Des devis construits sur votre brief', desc: 'Chaque proposition est chiffrée selon la taille du groupe, les prestations et le niveau de personnalisation. Tarifs nets et conditions fournisseurs disponibles sur demande.' },
+                    { title: 'Fiable et responsable', desc: 'Gestion sereine des imprévus, un interlocuteur unique, une assurance responsabilité civile professionnelle et des procédures d’urgence claires.' }
+                ],
+                cta: 'Créons ensemble la Catalogne de vos clients',
+                signature: 'Antoine Pilard · Tours & Detours', email: 'info@toursandetours.com', whatsapp: 'WhatsApp +34 623 97 31 05', phone: '+34 641 21 80 96', website: 'www.toursandetours.eu'
+            },
             why: { label: 'Pourquoi nous ?', title: 'La confiance de nos voyageurs', stats: [{ val: '150+', label: 'Voyageurs' }, { val: '5.0', label: 'Note moyenne' }, { val: '100%', label: 'Local' }], quote: "Une expérience inoubliable ! Antoine connaît la région comme sa poche et nous a emmenés dans des endroits où aucun touriste ne va.", back: '← Retour à l\'accueil' }
         },
         hero: {
@@ -499,6 +516,23 @@ export const translations = {
                     { title: "Total Flexibility", desc: "We adapt to your rhythm and wishes." }
                 ]
             },
+            agencies: {
+                label: 'Agencies', tag: 'How we work together', title: 'Simple for you, seamless for your clients',
+                steps: [
+                    { title: 'Intro call', desc: 'We get to know each other and check we share the same values and standards.' },
+                    { title: 'Your inquiry', desc: 'Send the brief by email or WhatsApp: dates, group, ages, interests, budget.' },
+                    { title: 'Tailored proposal', desc: 'Day experiences within 48 hours; multi-day programmes within 3 to 5 business days.' },
+                    { title: 'I coordinate', desc: 'Once approved, I book and brief every restaurant, winery and partner.' },
+                    { title: 'On the ground', desc: 'I’m guiding your clients or reachable on WhatsApp all day, with backup plans ready.' }
+                ],
+                boxes: [
+                    { title: 'White-label delivery if needed', desc: 'I represent your brand on the ground. Your clients stay your clients: no Tours & Detours branding and no direct solicitation.' },
+                    { title: 'Quotes built on your brief', desc: 'Every proposal is priced on your group size, services and level of customisation. Net rates and supplier terms are available on request.' },
+                    { title: 'Reliable & accountable', desc: 'Calm problem-solving, one point of contact, professional liability insurance and clear emergency procedures.' }
+                ],
+                cta: 'Let’s create your clients’ Catalonia together',
+                signature: 'Antoine Pilard · Tours & Detours', email: 'info@toursandetours.com', whatsapp: 'WhatsApp +34 623 97 31 05', phone: '+34 641 21 80 96', website: 'www.toursandetours.eu'
+            },
             why: { label: 'Why us?', title: 'The trust of our travelers', stats: [{ val: '150+', label: 'Travelers' }, { val: '5.0', label: 'Average rating' }, { val: '100%', label: 'Local' }], quote: "An unforgettable experience! Antoine knows the region like the back of his hand and took us to places where no tourist goes.", back: '← Back to Home' }
         },
         hero: {
@@ -952,6 +986,23 @@ export const translations = {
                     { title: "Itinerarios secretos", desc: "Evita las multitudes con nuestras rutas exclusivas." },
                     { title: "Flexibilidad total", desc: "Nos adaptamos a tu ritmo y deseos." }
                 ]
+            },
+            agencies: {
+                label: 'Agencias', tag: 'Cómo trabajamos juntos', title: 'Sencillo para ti, impecable para tus clientes',
+                steps: [
+                    { title: 'Primera llamada', desc: 'Nos conocemos y comprobamos que compartimos los mismos valores y exigencias.' },
+                    { title: 'Tu solicitud', desc: 'Envía el brief por email o WhatsApp: fechas, grupo, edades, intereses, presupuesto.' },
+                    { title: 'Propuesta a medida', desc: 'Experiencias de un día en 48 horas; programas de varios días en 3 a 5 días laborables.' },
+                    { title: 'Yo coordino', desc: 'Una vez aprobado, reservo e informo a cada restaurante, bodega y colaborador.' },
+                    { title: 'Sobre el terreno', desc: 'Guío a tus clientes o estoy localizable por WhatsApp todo el día, con planes alternativos preparados.' }
+                ],
+                boxes: [
+                    { title: 'Servicio de marca blanca si lo necesitas', desc: 'Represento a tu marca sobre el terreno. Tus clientes siguen siendo tus clientes: sin marca Tours & Detours y sin captación directa.' },
+                    { title: 'Presupuestos basados en tu brief', desc: 'Cada propuesta se calcula según el tamaño del grupo, los servicios y el nivel de personalización. Tarifas netas y condiciones de proveedores disponibles bajo petición.' },
+                    { title: 'Fiable y responsable', desc: 'Resolución serena de imprevistos, un único interlocutor, seguro de responsabilidad civil profesional y procedimientos de emergencia claros.' }
+                ],
+                cta: 'Creemos juntos la Cataluña de tus clientes',
+                signature: 'Antoine Pilard · Tours & Detours', email: 'info@toursandetours.com', whatsapp: 'WhatsApp +34 623 97 31 05', phone: '+34 641 21 80 96', website: 'www.toursandetours.eu'
             },
             why: { label: '¿Por qué nosotros?', title: 'La confianza de nuestros viajeros', stats: [{ val: '150+', label: 'Viajeros' }, { val: '5.0', label: 'Nota media' }, { val: '100%', label: 'Local' }], quote: "¡Una experiencia inolvidable! Antoine conoce la región como la palma de su mano y nos llevó a lugares donde no va ningún turista.", back: '← Volver al inicio' }
         },
