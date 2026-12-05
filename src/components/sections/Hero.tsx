@@ -5,9 +5,10 @@ import type { Translations } from "@/lib/translations";
 interface HeroProps {
   t: Translations;
   scrollToSection: (id: string) => void;
+  onAgenciesClick: () => void;
 }
 
-export const Hero = ({ t, scrollToSection }: HeroProps) => {
+export const Hero = ({ t, scrollToSection, onAgenciesClick }: HeroProps) => {
   return (
     <section className="relative hero-mobile-height flex items-center justify-center overflow-hidden">
       {/* Background still (compressed). If video returns: self-hosted footage
@@ -51,6 +52,15 @@ export const Hero = ({ t, scrollToSection }: HeroProps) => {
             >
               {t.hero.cta_contact}
             </Button>
+          </div>
+          <div className="mt-6 animate-fade-in-up delay-400">
+            <button
+              onClick={onAgenciesClick}
+              className="inline-flex items-center gap-1 text-sm md:text-base font-bold uppercase tracking-wide text-white/90 hover:text-white underline underline-offset-4 decoration-[#c9a961] transition-colors"
+            >
+              {t.hero.cta_agencies}
+              <ChevronRight className="w-4 h-4" />
+            </button>
           </div>
         </div>
       </div>

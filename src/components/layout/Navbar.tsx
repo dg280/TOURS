@@ -12,7 +12,7 @@ interface NavbarProps {
   onLiveClick: () => void;
   t: Translations; // translations object
   view: "home" | "about";
-  setView: (view: "home" | "about") => void;
+  setView: (view: "home" | "about" | "agencies") => void;
   activeSection?: string;
 }
 
@@ -31,8 +31,8 @@ export const Navbar = ({
 }: NavbarProps) => {
   const navItems =
     view === "home"
-      ? ["tours", "about", "avis", "contact"]
-      : ["home", "me", "philosophy", "different", "agencies", "why"];
+      ? ["tours", "about", "agencies", "avis", "contact"]
+      : ["home", "me", "philosophy", "different", "why"];
 
   const getLabel = (item: string) => {
     if (view === "home") {
@@ -40,9 +40,11 @@ export const Navbar = ({
         ? t.nav.avis
         : item === "about"
           ? t.nav.about
-          : item === "contact"
-            ? t.nav.contact
-            : t.nav.tours;
+          : item === "agencies"
+            ? t.nav.agencies
+            : item === "contact"
+              ? t.nav.contact
+              : t.nav.tours;
     } else {
       if (item === "home") return "HOME";
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -83,8 +85,8 @@ export const Navbar = ({
             <button
               key={item}
               onClick={() => {
-                if (item === "about") {
-                  setView("about");
+                if (item === "about" || item === "agencies") {
+                  setView(item);
                   setIsMobileMenuOpen(false);
                 } else if (item === "home") {
                   setView("home");
@@ -209,8 +211,8 @@ export const Navbar = ({
               <button
                 key={item}
                 onClick={() => {
-                  if (item === "about") {
-                    setView("about");
+                  if (item === "about" || item === "agencies") {
+                    setView(item);
                     setIsMobileMenuOpen(false);
                   } else if (item === "home") {
                     setView("home");

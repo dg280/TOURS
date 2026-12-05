@@ -13,7 +13,8 @@ export const translations = {
             live: 'Live Experience',
             no_live: 'Pas de tour en cours',
             enter_code: 'Entrez le code du tour',
-            home: 'Accueil'
+            home: 'Accueil',
+            agencies: 'Agences'
         },
         common: {
             back: 'Retour',
@@ -45,9 +46,6 @@ export const translations = {
                     { title: "Flexibilité totale", desc: "On s'adapte à votre rythme et vos envies." }
                 ]
             },
-            agencies: {
-                label: 'Agences', alt: 'Brochure agences Tours & Detours « How we work together » : nos 5 étapes de travail avec les agences, marque blanche, devis sur mesure et contacts'
-            },
             why: { label: 'Pourquoi nous ?', title: 'La confiance de nos voyageurs', stats: [{ val: '150+', label: 'Voyageurs' }, { val: '5.0', label: 'Note moyenne' }, { val: '100%', label: 'Local' }], quote: "Une expérience inoubliable ! Antoine connaît la région comme sa poche et nous a emmenés dans des endroits où aucun touriste ne va.", back: '← Retour à l\'accueil' }
         },
         hero: {
@@ -56,7 +54,11 @@ export const translations = {
             subtitle: 'Petits groupes, guide local passionné',
             description: 'Des excursions personnalisées pour découvrir les secrets de la Catalogne, loin des foules touristiques — culture, nature et aventure',
             cta_discover: 'Voir Tous les Tours',
-            cta_contact: 'Contactez-moi'
+            cta_contact: 'Contactez-moi',
+            cta_agencies: 'Agences : comment nous travaillons ensemble'
+        },
+        agencies: {
+            alt: 'Brochure agences Tours & Detours « How we work together » : nos 5 étapes de travail avec les agences, marque blanche, devis sur mesure et contacts'
         },
         seo: {
             title: 'Tours & Detours - Tours et Expériences Uniques à Barcelone',
@@ -474,7 +476,8 @@ export const translations = {
             live: 'Live Experience',
             no_live: 'No tour in progress',
             enter_code: 'Enter tour code',
-            home: 'Home'
+            home: 'Home',
+            agencies: 'Agencies'
         },
         common: {
             back: 'Back',
@@ -506,9 +509,6 @@ export const translations = {
                     { title: "Total Flexibility", desc: "We adapt to your rhythm and wishes." }
                 ]
             },
-            agencies: {
-                label: 'Agencies', alt: 'Tours & Detours agency brochure “How we work together”: our 5 steps for working with agencies, white-label delivery, tailored quotes and contact details'
-            },
             why: { label: 'Why us?', title: 'The trust of our travelers', stats: [{ val: '150+', label: 'Travelers' }, { val: '5.0', label: 'Average rating' }, { val: '100%', label: 'Local' }], quote: "An unforgettable experience! Antoine knows the region like the back of his hand and took us to places where no tourist goes.", back: '← Back to Home' }
         },
         hero: {
@@ -517,7 +517,11 @@ export const translations = {
             subtitle: 'Small groups, passionate local guide',
             description: 'Personalized excursions to discover the secrets of Catalonia, away from the tourist crowds — culture, nature, and adventure',
             cta_discover: 'See All Tours',
-            cta_contact: 'Contact Me'
+            cta_contact: 'Contact Me',
+            cta_agencies: 'Agencies: how we work together'
+        },
+        agencies: {
+            alt: 'Tours & Detours agency brochure “How we work together”: our 5 steps for working with agencies, white-label delivery, tailored quotes and contact details'
         },
         seo: {
             title: 'Tours & Detours - Unique Private Tours and Experiences in Barcelona and Catalonia',
@@ -935,7 +939,8 @@ export const translations = {
             live: 'Experiencia Live',
             no_live: 'No hay tour en curso',
             enter_code: 'Introduce el código del tour',
-            home: 'Inicio'
+            home: 'Inicio',
+            agencies: 'Agencias'
         },
         common: {
             back: 'Volver',
@@ -967,9 +972,6 @@ export const translations = {
                     { title: "Flexibilidad total", desc: "Nos adaptamos a tu ritmo y deseos." }
                 ]
             },
-            agencies: {
-                label: 'Agencias', alt: 'Folleto para agencias de Tours & Detours «How we work together»: nuestros 5 pasos para trabajar con agencias, marca blanca, presupuestos a medida y contactos'
-            },
             why: { label: '¿Por qué nosotros?', title: 'La confianza de nuestros viajeros', stats: [{ val: '150+', label: 'Viajeros' }, { val: '5.0', label: 'Nota media' }, { val: '100%', label: 'Local' }], quote: "¡Una experiencia inolvidable! Antoine conoce la región como la palma de su mano y nos llevó a lugares donde no va ningún turista.", back: '← Volver al inicio' }
         },
         hero: {
@@ -978,7 +980,11 @@ export const translations = {
             subtitle: 'Grupos pequeños, guía local apasionado',
             description: 'Excursiones personalizadas para descubrir los secretos de Cataluña, lejos de las multitudes — cultura, naturaleza y aventura',
             cta_discover: 'Ver Todos los Tours',
-            cta_contact: 'Contáctame'
+            cta_contact: 'Contáctame',
+            cta_agencies: 'Agencias: cómo trabajamos juntos'
+        },
+        agencies: {
+            alt: 'Folleto para agencias de Tours & Detours «How we work together»: nuestros 5 pasos para trabajar con agencias, marca blanca, presupuestos a medida y contactos'
         },
         seo: {
             title: 'Tours & Detours - Tours y Experiencias Únicas en Barcelona',

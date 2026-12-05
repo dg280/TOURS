@@ -203,22 +203,7 @@ export const AboutPage = ({
         </div>
       </section>
 
-      {/* SECTION 4: AGENCIES — Antoine's brochure page, shown as is */}
-      <section id="agencies" className="bg-white pt-12 md:pt-16">
-        <div className="container-custom">
-          <img
-            src="/agencies-brochure.jpg"
-            alt={at.agencies.alt}
-            width={1280}
-            height={904}
-            loading="lazy"
-            className="block w-full h-auto"
-          />
-        </div>
-
-      </section>
-
-      {/* SECTION 5: WHY US */}
+      {/* SECTION 4: WHY US */}
       <section id="why" className="relative py-12 md:py-16 bg-white">
         <div className="container-custom relative z-10 flex justify-center">
           <div className="w-full max-w-lg bg-gray-900 text-white rounded-3xl p-8 md:p-10 text-center shadow-2xl">

@@ -20,6 +20,13 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Agencies page -->
+  <url>
+    <loc>https://toursandetours.eu/agencies</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- Tour: Costa Brava & Girona -->
   <url>
     <loc>https://toursandetours.eu/tours/costa-brava-girona</loc>
