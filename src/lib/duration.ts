@@ -24,6 +24,9 @@ export function durationLabel(
   );
   if (key) return labels[key];
 
+  // A bare number of hours (admin "Durée estimée": "9") reads as "9h".
+  if (/^\d+([.,]\d+)?$/.test(duration.trim())) return `${duration.trim()}h`;
+
   const rule = PRIVATE[lang];
   if (rule.test.test(duration)) return duration;
   return duration.replace(/\btours?\b/i, (w) => rule.add(w));
