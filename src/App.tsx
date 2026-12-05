@@ -13,6 +13,7 @@ import { LiveJoinDialog } from "./components/live/LiveJoinDialog";
 import { BookingModal } from "./components/booking/BookingModal";
 import { SEO } from "./components/SEO";
 import { AboutPage } from "./pages/AboutPage";
+import { AgenciesPage } from "./pages/AgenciesPage";
 import { TourPage } from "./pages/TourPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { TopToursCarousel } from "./components/sections/TopToursCarousel";
@@ -47,7 +48,11 @@ function HomePage() {
 
   return (
     <>
-      <Hero t={t} scrollToSection={scrollToSection} />
+      <Hero
+        t={t}
+        scrollToSection={scrollToSection}
+        onAgenciesClick={() => navigate("/agencies")}
+      />
       <TopToursCarousel
         tours={tours}
         lang={lang}
@@ -191,7 +196,10 @@ function App() {
   const scrollToSection = (id: string | null) => {
     if (!id) return;
     // If on About page and trying to reach a home section, go home first
-    if (isAbout && ["top-tours", "tours", "avis", "contact"].includes(id)) {
+    if (
+      (isAbout || location.pathname === "/agencies") &&
+      ["top-tours", "tours", "avis", "contact"].includes(id)
+    ) {
       navigate("/");
       setTimeout(() => {
         const el = document.getElementById(id);
@@ -222,7 +230,7 @@ function App() {
         onLiveClick={() => setIsLiveJoinOpen(true)}
         t={t}
         view={view}
-        setView={(v) => navigate(v === "about" ? "/about" : "/")}
+        setView={(v) => navigate(v === "home" ? "/" : `/${v}`)}
         activeSection={activeSection}
       />
 
@@ -230,6 +238,7 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPageWrapper />} />
+          <Route path="/agencies" element={<AgenciesPage />} />
           <Route path="/tours/:slug" element={<TourPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
