@@ -4,7 +4,7 @@ export type Translations = typeof translations.fr;
 export const translations = {
     fr: {
         nav: {
-            tours: 'Nos Tours',
+            tours: 'Tours Privés',
             about: 'À Propos',
             guide: 'Votre Guide',
             avis: 'Avis',
@@ -53,7 +53,7 @@ export const translations = {
             title: 'Tours privés et Expériences Uniques à Barcelone et en Catalogne',
             subtitle: 'Petits groupes, guide local passionné',
             description: 'Des excursions personnalisées pour découvrir les secrets de la Catalogne, loin des foules touristiques — culture, nature et aventure',
-            cta_discover: 'Voir Tous les Tours',
+            cta_discover: 'Voir Tous les Tours Privés',
             cta_contact: 'Contactez-moi',
             cta_agencies: 'Agences : comment nous travaillons ensemble'
         },
@@ -61,8 +61,8 @@ export const translations = {
             alt: 'Brochure agences Tours & Detours « How we work together » : nos 5 étapes de travail avec les agences, marque blanche, devis sur mesure et contacts'
         },
         seo: {
-            title: 'Tours & Detours - Tours et Expériences Uniques à Barcelone',
-            description: 'Excursions personnalisées et tours guidés en Catalogne. Découvrez Girona, Costa Brava, Montserrat et plus encore avec un expert local.'
+            title: 'Tours & Detours - Tours Privés et Expériences Uniques à Barcelone',
+            description: 'Excursions privées personnalisées et visites guidées en Catalogne. Découvrez Girona, Costa Brava, Montserrat et plus encore avec un expert local.'
         },
         stats: {
             exp: "ans d'expérience",
@@ -78,7 +78,7 @@ export const translations = {
             section_title: 'Excursions Guidées en Catalogne',
             category_title: 'Trouvez votre prochaine aventure',
             selection_tag: 'Sélection du tour',
-            top_tours_title: 'Nos tours incontournables',
+            top_tours_title: 'Nos tours privés incontournables',
             top_tours_desc: 'Excursions privées en petit groupe à Barcelone et en Catalogne. Chaque excursion est soigneusement conçue pour vous offrir une expérience authentique, loin des sentiers battus et s’adaptant à vos intérêts.',
             section_desc: 'Chaque excursion est soigneusement conçue pour vous offrir une expérience authentique, loin des sentiers battus.',
             learn_more: 'Plus d\'Informations',
@@ -467,7 +467,7 @@ export const translations = {
     },
     en: {
         nav: {
-            tours: 'Our Tours',
+            tours: 'Private Tours',
             about: 'About',
             guide: 'Your Guide',
             avis: 'Reviews',
@@ -516,7 +516,7 @@ export const translations = {
             title: 'Unique private Tours and Experiences in Barcelona and Catalonia',
             subtitle: 'Small groups, passionate local guide',
             description: 'Personalized excursions to discover the secrets of Catalonia, away from the tourist crowds — culture, nature, and adventure',
-            cta_discover: 'See All Tours',
+            cta_discover: 'See All Private Tours',
             cta_contact: 'Contact Me',
             cta_agencies: 'Agencies: how we work together'
         },
@@ -525,7 +525,7 @@ export const translations = {
         },
         seo: {
             title: 'Tours & Detours - Unique Private Tours and Experiences in Barcelona and Catalonia',
-            description: 'Personalized excursions and guided tours in Catalonia. Discover Girona, Costa Brava, Montserrat and more with a local expert.'
+            description: 'Personalized private excursions and guided tours in Catalonia. Discover Girona, Costa Brava, Montserrat and more with a local expert.'
         },
         stats: {
             exp: 'years experience',
@@ -541,7 +541,7 @@ export const translations = {
             section_title: 'Guided Excursions in Catalonia',
             category_title: 'Find your next adventure',
             selection_tag: 'Tour Selection',
-            top_tours_title: 'Our Must-See Tours',
+            top_tours_title: 'Our Must-See Private Tours',
             top_tours_desc: 'Private excursions in small groups in Barcelona and Catalonia. Each excursion is carefully designed to offer you an authentic experience, off the beaten path and tailored to your interests.',
             section_desc: 'Each excursion is carefully designed to offer you an authentic experience, off the beaten path.',
             learn_more: 'More Information',
@@ -930,7 +930,7 @@ export const translations = {
     },
     es: {
         nav: {
-            tours: 'Nuestros Tours',
+            tours: 'Tours Privados',
             about: 'Sobre mí',
             guide: 'Tu Guía',
             avis: 'Opiniones',
@@ -979,7 +979,7 @@ export const translations = {
             title: 'Tours privados y Experiencias Únicas en Barcelona y Cataluña',
             subtitle: 'Grupos pequeños, guía local apasionado',
             description: 'Excursiones personalizadas para descubrir los secretos de Cataluña, lejos de las multitudes — cultura, naturaleza y aventura',
-            cta_discover: 'Ver Todos los Tours',
+            cta_discover: 'Ver Todos los Tours Privados',
             cta_contact: 'Contáctame',
             cta_agencies: 'Agencias: cómo trabajamos juntos'
         },
@@ -987,8 +987,8 @@ export const translations = {
             alt: 'Folleto para agencias de Tours & Detours «How we work together»: nuestros 5 pasos para trabajar con agencias, marca blanca, presupuestos a medida y contactos'
         },
         seo: {
-            title: 'Tours & Detours - Tours y Experiencias Únicas en Barcelona',
-            description: 'Excursiones personalizadas y tours guiados en Cataluña. Descubre Girona, Costa Brava, Montserrat y mucho más con un experto local.'
+            title: 'Tours & Detours - Tours Privados y Experiencias Únicas en Barcelona',
+            description: 'Excursiones privadas personalizadas y tours guiados en Cataluña. Descubre Girona, Costa Brava, Montserrat y mucho más con un experto local.'
         },
         stats: {
             exp: 'años de experiencia',
@@ -1004,7 +1004,7 @@ export const translations = {
             section_title: 'Excursions Guidées en Cataluña',
             category_title: 'Encuentra tu próxima aventura',
             selection_tag: 'Selección del tour',
-            top_tours_title: 'Nuestros tours imprescindibles',
+            top_tours_title: 'Nuestros tours privados imprescindibles',
             top_tours_desc: 'Excursiones privadas en grupos pequeños en Barcelona y Cataluña. Cada excursión está cuidadosamente diseñada para ofrecerle una experiencia auténtica, fuera de las rutas habituales y adaptada a sus intereses.',
             section_desc: 'Cada excursión está cuidadosamente diseñada para ofrecerte una experiencia auténtica, fuera de las rutas comunes.',
             learn_more: 'Más Información',

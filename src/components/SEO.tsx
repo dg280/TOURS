@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 
 interface SEOProps {
@@ -19,6 +20,21 @@ export const SEO = ({
     type = "website",
     lang = "en"
 }: SEOProps) => {
+    // react-helmet-async 2.x never touches <head> under React 19, so the
+    // static English tags from index.html stayed put after a language switch.
+    // Write the translated values onto the existing tags directly.
+    useEffect(() => {
+        document.title = title;
+        const setContent = (selector: string, value: string) =>
+            document.querySelectorAll(selector).forEach((m) => m.setAttribute('content', value));
+        setContent('meta[name="description"]', description);
+        setContent('meta[property="og:title"], meta[name="twitter:title"], meta[property="twitter:title"]', title);
+        setContent(
+            'meta[property="og:description"], meta[name="twitter:description"], meta[property="twitter:description"]',
+            description
+        );
+    }, [title, description]);
+
     return (
         <Helmet>
             {/* Basic Meta Tags */}

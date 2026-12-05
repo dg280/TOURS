@@ -218,7 +218,10 @@ function App() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEO title={t.seo.title} description={t.seo.description} lang={lang} />
+      {/* Tour pages keep the per-tour head served by api/tour-meta. */}
+      {!location.pathname.startsWith("/tours/") && (
+        <SEO title={t.seo.title} description={t.seo.description} lang={lang} />
+      )}
 
       <Navbar
         isScrolled={isScrolled}
