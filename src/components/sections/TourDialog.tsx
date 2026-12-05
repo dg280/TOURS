@@ -28,6 +28,7 @@ import type { Tour } from "@/lib/types";
 import type { Language, Translations } from "@/lib/translations";
 import { TourStructuredData } from "@/components/TourStructuredData";
 import { TourFAQ } from "@/components/TourFAQ";
+import { GoogleRatingBadge } from "@/components/GoogleRatingBadge";
 
 interface TourDialogProps {
   tour: Tour | null;
@@ -348,7 +349,7 @@ export const TourDialog = ({
                     <p className="text-gray-500 text-sm mb-1">
                       {t.tours.from_price}
                     </p>
-                    <div className="flex items-baseline gap-2 mb-6">
+                    <div className="flex items-baseline gap-2 mb-3">
                       <span className="text-4xl font-bold text-gray-900">
                         {tour.pricing_tiers &&
                         Object.keys(tour.pricing_tiers).length > 0
@@ -367,6 +368,7 @@ export const TourDialog = ({
                         /{t.tours.per_person}
                       </span>
                     </div>
+                    <GoogleRatingBadge lang={lang} t={t} className="mb-5" />
                     <Button
                       onClick={() => {
                         onOpenChange(false);

@@ -150,6 +150,10 @@ export const translations = {
             tag: 'TÉMOIGNAGES',
             title: 'Ce que disent nos voyageurs'
         },
+        google_rating: {
+            on_google: 'sur Google',
+            reviews: 'avis'
+        },
         contact: {
             tag: 'RÉSERVATION',
             title: 'Prêt à découvrir la Catalogne ?',
@@ -607,6 +611,10 @@ export const translations = {
             tag: 'TESTIMONIALS',
             title: 'What our travelers say'
         },
+        google_rating: {
+            on_google: 'on Google',
+            reviews: 'reviews'
+        },
         contact: {
             tag: 'BOOKING',
             title: 'Ready to discover Catalonia?',
@@ -1063,6 +1071,10 @@ export const translations = {
         testimonials: {
             tag: 'TESTIMONIOS',
             title: 'Lo que dicen nuestros viajeros'
+        },
+        google_rating: {
+            on_google: 'en Google',
+            reviews: 'reseñas'
         },
         contact: {
             tag: 'RESERVAS',
