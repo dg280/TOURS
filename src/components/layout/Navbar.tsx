@@ -32,7 +32,7 @@ export const Navbar = ({
   const navItems =
     view === "home"
       ? ["tours", "about", "avis", "contact"]
-      : ["home", "me", "philosophy", "different", "why"];
+      : ["home", "me", "philosophy", "different", "agencies", "why"];
 
   const getLabel = (item: string) => {
     if (view === "home") {
