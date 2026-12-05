@@ -9,15 +9,17 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 
-import type { Translations } from "@/lib/translations";
+import type { Language, Translations } from "@/lib/translations";
 import type { Testimonial } from "@/lib/types";
+import { GoogleRatingBadge } from "@/components/GoogleRatingBadge";
 
 interface TestimonialsProps {
   t: Translations;
+  lang: Language;
   testimonials: Testimonial[];
 }
 
-export const Testimonials = ({ t, testimonials }: TestimonialsProps) => {
+export const Testimonials = ({ t, lang, testimonials }: TestimonialsProps) => {
   // AggregateRating + individual Review schema for Google rich snippets
   // (stars in search results → higher CTR)
   const reviewSchema = useMemo(() => {
@@ -66,6 +68,7 @@ export const Testimonials = ({ t, testimonials }: TestimonialsProps) => {
             <h2 className="text-2xl font-bold text-gray-900">
               {t.testimonials.title}
             </h2>
+            <GoogleRatingBadge lang={lang} t={t} className="mt-3" />
           </div>
 
           <Carousel
