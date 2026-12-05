@@ -92,7 +92,8 @@ export const translations = {
             duration_labels: {
                 "Journée entière": "Journée entière",
                 "Demi-journée": "Demi-journée",
-                "Demi/Journée entière": "Demi/Journée entière"
+                "Demi/Journée entière": "Demi/Journée entière",
+                "Full tour": "Tour privé complet"
             },
             categories: {
                 nature: 'Nature',
@@ -546,7 +547,8 @@ export const translations = {
             duration_labels: {
                 "Journée entière": "Full Day",
                 "Demi-journée": "Half Day",
-                "Demi/Journée entière": "Half/Full Day"
+                "Demi/Journée entière": "Half/Full Day",
+                "Full tour": "Full private tour"
             },
             categories: {
                 nature: 'Nature',
@@ -1000,7 +1002,8 @@ export const translations = {
             duration_labels: {
                 "Journée entière": "Día completo",
                 "Demi-journée": "Medio día",
-                "Demi/Journée entière": "Medio/Día completo"
+                "Demi/Journée entière": "Medio/Día completo",
+                "Full tour": "Tour privado completo"
             },
             categories: {
                 nature: 'Naturaleza',

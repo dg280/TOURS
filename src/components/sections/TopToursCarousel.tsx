@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import type { Tour } from "@/lib/types";
 import type { Language, Translations } from "@/lib/translations";
 import { responsiveImage, CARD_IMAGE_SIZES } from "@/lib/image";
+import { durationLabel } from "@/lib/duration";
 
 interface TopToursCarouselProps {
   tours: Tour[];
@@ -153,9 +154,7 @@ export const TopToursCarousel = ({
                       <div className="flex items-center gap-4 text-xs text-gray-500 mb-3">
                         <span className="flex items-center gap-1">
                           <Clock className="w-4 h-4 text-gold-text" />
-                          {(t.tours.duration_labels as Record<string, string>)[
-                            tour.duration
-                          ] || tour.duration}
+                          {durationLabel(tour.duration, t, lang)}
                         </span>
                       </div>
 
