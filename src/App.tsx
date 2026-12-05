@@ -77,7 +77,7 @@ function HomePage() {
         <div className="absolute bottom-0 left-0 w-40 h-40 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2" />
       </section>
 
-      <Testimonials t={t} testimonials={testimonials} />
+      <Testimonials t={t} lang={lang} testimonials={testimonials} />
       <Contact
         t={t}
         tours={tours}
