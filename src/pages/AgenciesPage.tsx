@@ -2,7 +2,8 @@ import { useEffect } from "react";
 import { useAppContext } from "@/contexts/useAppContext";
 
 // Antoine's HD photos, laid over the 4 (blurry) photos of the brochure page.
-// Positions are the brochure's photo slots, in pixels of the 1280x904 image.
+// Positions are the brochure's photo slots, in pixels of the 1280x732 image
+// (the brochure without its dark contact band, demande #45).
 const PHOTOS = [
   { src: "/agencies-collioure-beach.jpg", left: 69, right: 342 },
   { src: "/agencies-calella.jpg", left: 359, right: 632 },
@@ -11,6 +12,7 @@ const PHOTOS = [
 ];
 const PHOTO_TOP = 517;
 const PHOTO_BOTTOM = 697;
+const BROCHURE_HEIGHT = 732;
 
 // Antoine's agency brochure page "How we work together", shown as is.
 export function AgenciesPage() {
@@ -28,7 +30,7 @@ export function AgenciesPage() {
             src="/agencies-brochure.jpg"
             alt={t.agencies.alt}
             width={1280}
-            height={904}
+            height={BROCHURE_HEIGHT}
             className="block w-full h-auto"
           />
           {PHOTOS.map((photo) => (
@@ -41,8 +43,8 @@ export function AgenciesPage() {
                 backgroundImage: `url(${photo.src})`,
                 left: `${(photo.left / 1280) * 100}%`,
                 width: `${((photo.right - photo.left) / 1280) * 100}%`,
-                top: `${(PHOTO_TOP / 904) * 100}%`,
-                height: `${((PHOTO_BOTTOM - PHOTO_TOP) / 904) * 100}%`,
+                top: `${(PHOTO_TOP / BROCHURE_HEIGHT) * 100}%`,
+                height: `${((PHOTO_BOTTOM - PHOTO_TOP) / BROCHURE_HEIGHT) * 100}%`,
                 borderRadius: "2.2% / 3.3%",
               }}
             />
