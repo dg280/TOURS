@@ -307,7 +307,16 @@ export function AppProvider({ children }: { children: ReactNode }) {
         price: dObj.price ?? cObj.price ?? bObj.price ?? 0,
         image: getVal(bObj.image, dObj.image, cObj.image) || "",
         images: getVal(bObj.images, dObj.images, cObj.images) || [],
-        duration: getVal(bObj.duration, dObj.duration, cObj.duration) || "",
+        // Tours created in the admin only get an estimated duration (the form
+        // has no "duration" field): show it under the photo instead of nothing.
+        duration:
+          getVal(bObj.duration, dObj.duration, cObj.duration) ||
+          (
+            dObj.estimatedDuration ||
+            cObj.estimatedDuration ||
+            bObj.estimatedDuration ||
+            ""
+          ).trim(),
         groupSize: getVal(bObj.groupSize, dObj.groupSize, cObj.groupSize) || "",
         category: getVal(bObj.category, dObj.category, cObj.category) || "",
         pricing_tiers:

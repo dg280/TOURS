@@ -29,6 +29,7 @@ import type { Language, Translations } from "@/lib/translations";
 import { TourStructuredData } from "@/components/TourStructuredData";
 import { TourFAQ } from "@/components/TourFAQ";
 import { GoogleRatingBadge } from "@/components/GoogleRatingBadge";
+import { durationLabel } from "@/lib/duration";
 
 interface TourDialogProps {
   tour: Tour | null;
@@ -391,9 +392,7 @@ export const TourDialog = ({
                           <CheckCircle2 className="w-4 h-4 text-gold-text" />
                         </div>
                         <span className="font-medium">
-                          {(t.tours.duration_labels as Record<string, string>)[
-                            tour.duration
-                          ] || tour.duration}
+                          {durationLabel(tour.duration, t, lang)}
                         </span>
                       </div>
                       <div className="flex items-center gap-3 text-gray-600">
