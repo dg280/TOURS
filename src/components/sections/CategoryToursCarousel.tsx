@@ -18,6 +18,7 @@ import { cn } from "@/lib/utils";
 import type { Tour } from "@/lib/types";
 import type { Language, Translations } from "@/lib/translations";
 import { responsiveImage, CARD_IMAGE_SIZES } from "@/lib/image";
+import { durationLabel } from "@/lib/duration";
 
 interface CategoryToursCarouselProps {
   tours: Tour[];
@@ -184,9 +185,7 @@ export const CategoryToursCarousel = ({
                                 : tour.title}
                           </h3>
                           <p className="text-xs text-gray-500 mb-3">
-                            {(
-                              t.tours.duration_labels as Record<string, string>
-                            )[tour.duration] || tour.duration}
+                            {durationLabel(tour.duration, t, lang)}
                           </p>
 
                           <Button
