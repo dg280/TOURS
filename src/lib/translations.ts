@@ -59,6 +59,7 @@ export const translations = {
         },
         agencies: {
             image: '/agencies-brochure-fr.jpg',
+            banner: 'Créons ensemble la Catalogne de vos clients',
             alt: 'Brochure agences Tours & Detours « Comment nous travaillons ensemble » : nos 5 étapes de travail avec les agences, marque blanche, devis sur mesure et engagements'
         },
         seo: {
@@ -523,6 +524,7 @@ export const translations = {
         },
         agencies: {
             image: '/agencies-brochure.jpg',
+            banner: 'Let’s create your clients’ Catalonia together',
             alt: 'Tours & Detours agency brochure “How we work together”: our 5 steps for working with agencies, white-label delivery, tailored quotes and commitments'
         },
         seo: {
@@ -987,6 +989,7 @@ export const translations = {
         },
         agencies: {
             image: '/agencies-brochure-es.jpg',
+            banner: 'Creemos juntos la Cataluña de sus clientes',
             alt: 'Folleto para agencias de Tours & Detours «Cómo trabajamos juntos»: nuestros 5 pasos para trabajar con agencias, marca blanca, presupuestos a medida y compromisos'
         },
         seo: {
