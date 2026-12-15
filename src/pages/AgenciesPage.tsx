@@ -14,7 +14,8 @@ const PHOTO_TOP = 517;
 const PHOTO_BOTTOM = 697;
 const BROCHURE_HEIGHT = 732;
 
-// Antoine's agency brochure page "How we work together", shown as is.
+// Antoine's agency brochure page "How we work together", shown as is, in the
+// site's language (same page with its texts translated, demande #45).
 export function AgenciesPage() {
   const { t } = useAppContext();
 
@@ -27,7 +28,7 @@ export function AgenciesPage() {
       <div className="container-custom">
         <div className="relative">
           <img
-            src="/agencies-brochure.jpg"
+            src={t.agencies.image}
             alt={t.agencies.alt}
             width={1280}
             height={BROCHURE_HEIGHT}
