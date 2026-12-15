@@ -11,8 +11,15 @@ const PHOTOS = [
 ];
 const PHOTO_TOP = 517;
 const PHOTO_BOTTOM = 697;
+// The translated brochure (FR/ES) covers its rows 0-732: title, 5 steps,
+// 3 boxes and photo row; the dark contact band below keeps its pixels, only
+// its phrase is rewritten (demande #49).
+const TRANSLATED_HEIGHT = 732;
+const BANNER = { left: 69, right: 800, top: 755, bottom: 805 };
+const BANNER_COLOR = "#273238";
 
-// Antoine's agency brochure page "How we work together", shown as is.
+// Antoine's agency brochure page "How we work together", shown as is, in the
+// site's language.
 export function AgenciesPage() {
   const { t } = useAppContext();
 
@@ -23,7 +30,7 @@ export function AgenciesPage() {
   return (
     <section id="agencies" className="bg-white pt-28 md:pt-32 pb-12 md:pb-16">
       <div className="container-custom">
-        <div className="relative">
+        <div className="relative" style={{ containerType: "inline-size" }}>
           <img
             src="/agencies-brochure.jpg"
             alt={t.agencies.alt}
@@ -31,6 +38,37 @@ export function AgenciesPage() {
             height={904}
             className="block w-full h-auto"
           />
+          {t.agencies.image && (
+            <div
+              data-agency-translation
+              aria-hidden="true"
+              className="absolute left-0 top-0 w-full bg-no-repeat"
+              style={{
+                backgroundImage: `url(${t.agencies.image})`,
+                backgroundSize: "100% 100%",
+                height: `${(TRANSLATED_HEIGHT / 904) * 100}%`,
+              }}
+            />
+          )}
+          {t.agencies.banner && (
+            <p
+              data-agency-banner
+              aria-hidden="true"
+              className="absolute flex items-center text-white leading-none whitespace-nowrap"
+              style={{
+                left: `${(BANNER.left / 1280) * 100}%`,
+                width: `${((BANNER.right - BANNER.left) / 1280) * 100}%`,
+                top: `${(BANNER.top / 904) * 100}%`,
+                height: `${((BANNER.bottom - BANNER.top) / 904) * 100}%`,
+                backgroundColor: BANNER_COLOR,
+                fontFamily: "Montserrat, sans-serif",
+                fontWeight: 700,
+                fontSize: "2.6cqw",
+              }}
+            >
+              {t.agencies.banner}
+            </p>
+          )}
           {PHOTOS.map((photo) => (
             <div
               key={photo.src}
