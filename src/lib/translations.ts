@@ -58,7 +58,9 @@ export const translations = {
             cta_agencies: 'Agences : comment nous travaillons ensemble'
         },
         agencies: {
-            alt: 'Brochure agences Tours & Detours « How we work together » : nos 5 étapes de travail avec les agences, marque blanche, devis sur mesure et contacts'
+            image: '/agencies-brochure-fr.jpg',
+            banner: 'Créons ensemble la Catalogne de vos clients',
+            alt: 'Brochure agences Tours & Detours « Comment nous travaillons ensemble » : nos 5 étapes de travail avec les agences, marque blanche, devis sur mesure et engagements'
         },
         seo: {
             title: 'Tours & Detours - Tours et Expériences Uniques à Barcelone',
@@ -521,7 +523,9 @@ export const translations = {
             cta_agencies: 'Agencies: how we work together'
         },
         agencies: {
-            alt: 'Tours & Detours agency brochure “How we work together”: our 5 steps for working with agencies, white-label delivery, tailored quotes and contact details'
+            image: '/agencies-brochure.jpg',
+            banner: 'Let’s create your clients’ Catalonia together',
+            alt: 'Tours & Detours agency brochure “How we work together”: our 5 steps for working with agencies, white-label delivery, tailored quotes and commitments'
         },
         seo: {
             title: 'Tours & Detours - Unique Private Tours and Experiences in Barcelona and Catalonia',
@@ -984,7 +988,9 @@ export const translations = {
             cta_agencies: 'Agencias: cómo trabajamos juntos'
         },
         agencies: {
-            alt: 'Folleto para agencias de Tours & Detours «How we work together»: nuestros 5 pasos para trabajar con agencias, marca blanca, presupuestos a medida y contactos'
+            image: '/agencies-brochure-es.jpg',
+            banner: 'Creemos juntos la Cataluña de sus clientes',
+            alt: 'Folleto para agencias de Tours & Detours «Cómo trabajamos juntos»: nuestros 5 pasos para trabajar con agencias, marca blanca, presupuestos a medida y compromisos'
         },
         seo: {
             title: 'Tours & Detours - Tours y Experiencias Únicas en Barcelona',
