@@ -219,6 +219,21 @@
   background: var(--background-color);
 }
 
+/* Voile sombre concentré derrière le texte du hero (demande #53 : titres plus
+   contrastés), la photo reste visible sur les bords */
+.hero-text-scrim {
+  background: radial-gradient(
+    ellipse 95% 65% at center,
+    rgba(0, 0, 0, 0.55) 0%,
+    rgba(0, 0, 0, 0.45) 60%,
+    rgba(0, 0, 0, 0.1) 100%
+  );
+}
+
+.hero-text-shadow {
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.6);
+}
+
 /* Card hover effects */
 .tour-card {
   transition:
