@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Inter:wght@400;600&family=Montserrat:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;600&family=Montserrat:wght@700&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -150,6 +150,68 @@
 
 .delay-500 {
   animation-delay: 0.5s;
+}
+
+/* Demande #53 : propositions de titres, activées par ?titres=1 / ?titres=2
+   (attribut data-titres posé sur <html> dans main.tsx). */
+
+/* Proposition 1 « Moderne » : sans-serif géométrique grasse, sans espacement */
+[data-titres="1"] h1,
+[data-titres="1"] h2,
+[data-titres="1"] h3 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+}
+
+[data-titres="1"] section h2 {
+  font-size: clamp(1.875rem, 5vw, 3rem);
+  color: #111827;
+}
+
+/* Proposition 2 « Élégante renforcée » : serif en vrai gras, plus grande,
+   soulignée d'un filet doré ; les petits titres de cartes passent en Inter */
+[data-titres="2"] h1,
+[data-titres="2"] h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.1;
+}
+
+[data-titres="2"] h1 {
+  font-size: clamp(2.75rem, 8vw, 5rem);
+}
+
+[data-titres="2"] section h2 {
+  font-size: clamp(2.25rem, 6vw, 3.75rem);
+  color: #111827;
+}
+
+[data-titres="2"] section h2::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 0.75rem;
+  background: var(--primary-color);
+}
+
+[data-titres="2"] .text-center h2::after,
+[data-titres="2"] h2.text-center::after {
+  margin-inline: auto;
+}
+
+[data-titres="2"] h3 {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* Contraste du titre principal sur la photo, pour les deux propositions */
+[data-titres] h1 {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 
 /* Hero overlay gradient */
