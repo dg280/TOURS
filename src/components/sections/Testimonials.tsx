@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import { useMemo, useRef } from "react";
 import { Helmet } from "react-helmet-async";
 import { Star } from "lucide-react";
 import {
@@ -11,7 +11,9 @@ import {
 
 import type { Language, Translations } from "@/lib/translations";
 import type { Testimonial } from "@/lib/types";
+import type { GoogleTestimonial } from "@/lib/google-reviews";
 import { GoogleRatingBadge } from "@/components/GoogleRatingBadge";
+import { useGoogleReviews } from "@/hooks/useGoogleReviews";
 
 interface TestimonialsProps {
   t: Translations;
@@ -20,6 +22,19 @@ interface TestimonialsProps {
 }
 
 export const Testimonials = ({ t, lang, testimonials }: TestimonialsProps) => {
+  const sectionRef = useRef<HTMLElement>(null);
+  const live = useGoogleReviews(sectionRef, lang);
+
+  // Live Google reviews first, then ours (minus those copied from Google).
+  const displayed = useMemo<GoogleTestimonial[]>(() => {
+    const google = live?.reviews ?? [];
+    const names = new Set(google.map((r) => r.name.toLowerCase()));
+    return [
+      ...google,
+      ...testimonials.filter((r) => !names.has(r.name.toLowerCase())),
+    ];
+  }, [live, testimonials]);
+
   // AggregateRating + individual Review schema for Google rich snippets
   // (stars in search results → higher CTR)
   const reviewSchema = useMemo(() => {
@@ -51,7 +66,7 @@ export const Testimonials = ({ t, lang, testimonials }: TestimonialsProps) => {
   }, [testimonials]);
 
   return (
-    <section id="avis" className="py-10 bg-white overflow-hidden">
+    <section ref={sectionRef} id="avis"className="py-10 bg-white overflow-hidden">
       {reviewSchema && (
         <Helmet>
           <script type="application/ld+json">
@@ -72,9 +87,9 @@ export const Testimonials = ({ t, lang, testimonials }: TestimonialsProps) => {
           </div>
 
           <Carousel
-            // Reviews arrive from the database after first render: remount so
-            // Embla measures the real slides instead of the static fallback.
-            key={testimonials.length}
+            // Reviews arrive from the database and Google after first render:
+            // remount so Embla measures the real slides, not the static fallback.
+            key={displayed.length}
             opts={{
               align: "start",
               loop: true,
@@ -82,7 +97,7 @@ export const Testimonials = ({ t, lang, testimonials }: TestimonialsProps) => {
             className="w-full max-w-5xl mx-auto"
           >
             <CarouselContent className="-ml-4">
-              {testimonials.map((testimonial) => (
+              {displayed.map((testimonial) => (
                 <CarouselItem
                   key={testimonial.id}
                   className="pl-4 md:basis-1/2"
@@ -106,7 +121,20 @@ export const Testimonials = ({ t, lang, testimonials }: TestimonialsProps) => {
                         {testimonial.avatar}
                       </div>
                       <div>
-                        <p className="font-bold">{testimonial.name}</p>
+                        <p className="font-bold">
+                          {testimonial.authorUrl ? (
+                            <a
+                              href={testimonial.authorUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="hover:underline"
+                            >
+                              {testimonial.name}
+                            </a>
+                          ) : (
+                            testimonial.name
+                          )}
+                        </p>
                         <p className="text-sm text-gray-500">
                           {testimonial.loc}
                         </p>
